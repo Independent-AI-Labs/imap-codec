@@ -28,6 +28,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Made imap-types `no_std` (requires `alloc`), unless `arbitrary` or `tag_generator` are enabled
 * Made imap-codec `no_std` (requires `alloc`)
 * Added `ResponseCodec::with_body_recursion_limit` to configure the recursion limit of `BODY` and `BODYSTRUCTURE`
+* Added `DateTime::new`, `NaiveDate::new` and field accessors (`date`, `hour`, `minute`, `second`, `offset_minutes`, `year`, `month`, `day`)
 
 ### Changed
 
@@ -43,6 +44,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Report the input offset at which decoding failed in `*DecodeError::Failed`
   * Breaking API change: `Failed` is now `Failed { offset }` in all `*DecodeError`s
   * Match `Failed { .. }` to ignore the offset
+* Removed the `chrono` dependency (unmaintained, RUSTSEC-2026-0543)
+  * imap-codec no longer depends on any date library
 
 ### Fixed
 
