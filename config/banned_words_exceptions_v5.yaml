@@ -1,0 +1,133 @@
+exceptions:
+  - rule: bcompatibility-b
+    path: ^CHANGELOG\.md$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: bempower-b
+    path: ^CONTRIBUTING\.md$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: bbest-effort-b
+    path: ^CONTRIBUTING\.md$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: this-is-not
+    path: ^README\.md$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: bmaybe-b
+    path: ^README\.md$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: bendeavor-b
+    path: ^README\.md$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: latest-b
+    path: ^assets/docker/grcov/Dockerfile$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: bfacilitates-b
+    path: ^imap-codec/src/codec/encode\.rs$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: bseamlessly-b
+    path: ^imap-codec/src/fragmentizer\.rs$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: bbest-effort-b
+    path: ^imap-codec/src/fragmentizer\.rs$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: bfor-now-b
+    path: ^imap-codec/src/fragmentizer\.rs$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: bcomprehensive-b
+    path: ^imap-codec/src/lib\.rs$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: bcompatibility-b
+    path: ^imap-codec/src/response\.rs$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: bfor-now-b
+    path: ^imap-codec/src/response\.rs$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: bfor-now-b
+    path: ^imap-codec/src/testing\.rs$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: bfallback-b
+    path: ^imap-types/src/arbitrary\.rs$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: bfall-back-b
+    path: ^imap-types/src/command\.rs$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: bplaceholders-b
+    path: ^imap-types/src/command\.rs$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: bsilent
+    path: ^imap-types/src/command\.rs$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: bunlock-b
+    path: ^imap-types/src/lib\.rs$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: bunlocks-b
+    path: ^imap-types/src/lib\.rs$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
+  - rule: bfallback-b
+    path: ^imap-types/src/response\.rs$
+    rationale: Text written by the third-party project duesee/imap-codec, present in its main branch, which this fork tracks.
+    owner: workspace-streams
+    review_date: '2027-06-28'
+    removal: Remove when upstream no longer has the matching text, or when himalaya stops using this fork.
