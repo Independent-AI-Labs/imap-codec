@@ -24,7 +24,7 @@ fn criterion_benchmark(c: &mut Criterion) {
         let input = serialize(&codec, &object);
         c.bench_function(
             format!("bench_response_parse_{instance}_imap_proto").as_str(),
-            |b| b.iter(|| ImapProtoResponse::from_bytes(black_box(&input[..]))),
+            |b| b.iter(|| ImapProtoResponse::parse(black_box(&input[..]))),
         );
     }
 }

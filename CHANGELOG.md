@@ -45,7 +45,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   * Breaking API change: `Failed` is now `Failed { offset }` in all `*DecodeError`s
   * Match `Failed { .. }` to ignore the offset
 * Removed the `chrono` dependency (unmaintained, RUSTSEC-2026-0543)
-  * imap-codec no longer depends on any date library
+  * imap-codec and imap-types no longer depend on any date library
+  * Breaking API change: `DateTime` and `NaiveDate` hold their own fields, and the conversions from and to chrono types are gone
+  * `validate` and `unvalidated` take the fields instead of a chrono value
+  * `DateTime` equality compares fields; use `DateTime::timestamp` to compare instants
+  * Removed `DateTimeError::UnalignedOffset`
+  * The serde representation is still an RFC 3339 string
+* Removed the Stalwart comparison from the command benchmark
+  * It pulled a whole mail server, and its advisories, into `Cargo.lock`
+* Removed the unused `imap-codec/Cargo.lock`; the workspace uses the root lockfile
 
 ### Fixed
 
